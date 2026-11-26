@@ -1,0 +1,14 @@
+config.py
+__pycache__/
+*.pyc
+temp_audio.wav
+static/
+*.jpg
+*.jpeg
+*.png
+*.mp3
+*.wav
+*.ogg
+*.mp4
+*.avi
+*.mov
